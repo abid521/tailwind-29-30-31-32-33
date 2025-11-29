@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap");
+@import "tailwindcss";
+
+@layer components {
+  .btn {
+    @apply border border-slate-400 rounded px-5 py-1.5 hover:bg-slate-200;
+  }
+
+  .btn-primary {
+    @apply bg-blue-500 hover:bg-blue-700 text-white border-blue-500;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-500 hover:bg-gray-700 text-white border-gray-500;
+  }
+
+  .btn-success {
+    @apply bg-green-500 hover:bg-green-700 text-white border-green-500;
+  }
+
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-700 text-white border-red-500;
+  }
+
+  .btn-warning {
+    @apply bg-yellow-500 hover:bg-yellow-700 text-black border-yellow-500;
+  }
+
+  .btn-info {
+    @apply bg-cyan-500 hover:bg-cyan-700 text-white border-cyan-500;
+  }
+
+  .btn-light {
+    @apply bg-white hover:bg-white text-black;
+  }
+}
+
+.btn-dark {
+  @apply bg-black hover:bg-black text-white border-black;
+}
+
+.btn-link {
+  @apply text-blue-600 underline border-none;
+}
+
+@layer components {
+  .img-gallery {
+    @apply size-50 hover:scale-110 ml-5 transition duration-1000 hover:brightness-110 rounded-full border-2 border-red-500 hover:border-2 hover:border-red-200;
+  }
+}
+
+@theme {
+  --font-moondance: "Science Gothic", "sans-serif";
+}
